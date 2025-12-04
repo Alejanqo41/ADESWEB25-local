@@ -1,4 +1,4 @@
-## 🚀 Flujo de Uso: Publicación de un Juego
+##  Flujo de Uso: Publicación de un Juego
 
 ### Detalle de una Funcionalidad
 
