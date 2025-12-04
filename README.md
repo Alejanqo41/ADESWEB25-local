@@ -1,6 +1,6 @@
-# 🎮 GAME HUB: El Centro Social y de Desarrollo de Videojuegos
+#  GAME HUB: El Centro Social y de Desarrollo de Videojuegos
 
-## 1. 📢 Descripción del Proyecto
+## 1.  Descripción del Proyecto
 
 **Game Hub** es una plataforma web integral. Su objetivo es fusionar una red social, una plataforma de publicación de juegos *indie*, y un portal de tendencias en un único entorno.
 
@@ -10,7 +10,7 @@ Puedes ver el detalle funcional del chat aquí: [Ver el Detalle Funcional](./det
 
 ---
 
-## 2. 🎯 Público Objetivo
+## 2.  Público Objetivo
 
 El proyecto está dirigido a dos grupos principales:
 
@@ -26,7 +26,7 @@ El proyecto está dirigido a dos grupos principales:
 
 ---
 
-## 3. ✨ Funcionalidades Principales
+## 3.  Funcionalidades Principales
 
 ### Fases del Desarrollo (Lista Numerada)
 1.  **Módulo de Login/Registro** y configuración inicial.
@@ -42,7 +42,7 @@ El proyecto está dirigido a dos grupos principales:
 
 ---
 
-## 4. ⚙️ Tecnologías Previstas
+## 4.  Tecnologías Previstas
 
 ### 4.1. Frontend
 Utilizaremos **React** para construir interfaces de usuario rápidas.
